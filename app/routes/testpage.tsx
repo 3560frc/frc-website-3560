@@ -19,7 +19,7 @@ export default function ContactPage() {
 
 
 
-      <div>
+      <div className="">
         <h1>Like y'all are fishes. BTW this is a test...</h1>
         <h1>The people around me are so mean!</h1>
       </div>
