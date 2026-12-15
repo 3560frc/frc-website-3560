@@ -206,7 +206,7 @@ function MainText() {
         Ready to build the future? Join our robotics club and dive into hands-on
         fun with robots! Registrations are now open for grade 9 - 12's. Work on
         cool projects, learn new skills, and compete in exciting challenges.
-        Don’t wait—sign up today and start your robotics adventure!
+        Don’t wait sign up today and start your robotics adventure!
       </p>
       <div className="flex gap-4">
         <WolfButton title="Let's Chat" href="/donors" />
