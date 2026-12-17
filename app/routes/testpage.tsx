@@ -17,11 +17,20 @@ export default function ContactPage() {
         <div className="bg-black absolute w-full h-full top-0 left-0 opacity-60"></div>
       </div>
 
+    
 
-
-      <div className="">
-        <h1>Like y'all are fishes. BTW this is a test...</h1>
-        <h1>The people around me are so mean!</h1>
+      <div className="p-5 flex flex-col items-center justify-center bg-[url('public/frcbg.jpg')] bg-cover bg-center">
+        
+        <hr className="border-white border-t w-full"></hr>
+        <div className="flex flex-col p-5 m-5 items-center justify-center">
+          <h1 className="font-[Passion_One] text-7xl">Donate Today!</h1>
+          <h3 className="pt-2">The Future of Robotics is NOT cheap. We need your help to keep on building and competing!</h3>
+          <h3>Your help is only a click away!</h3>
+        </div>
+        <div>
+          
+        </div>
+        <hr className="border-white border-t w-full"></hr>
       </div>
       
       

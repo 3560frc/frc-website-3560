@@ -95,10 +95,10 @@ const links: {
           name: "Contact",
           link: "/donors",
         },
-    //    {
-    //      name: "donors",
-    //      link: "/testpage",
-    //    },
+        {
+          name: "donors",
+          link: "/testpage",
+        },
         { name: "Registration", link: "/registration" },
       ],
     },
