@@ -92,8 +92,12 @@ const links: {
       break: true,
       options: [
         {
-          name: "Donors & Contact",
+          name: "Contact",
           link: "/donors",
+        },
+        {
+          name: "donors",
+          link: "/testpage",
         },
         { name: "Registration", link: "/registration" },
       ],

@@ -195,7 +195,7 @@ function Testimonials() {
 function MainText() {
   return (
     <article className="relative w-full lg:w-1/2">
-      <div className="w-14 bg-blue-400 h-1 rounded mb-3" />
+      <div className="w-14 bg-[url(/public/frcbg.jpg)] h-1 rounded mb-3" />
       <h1 className="font-[Passion_One] text-3xl mb-1 uppercase ">
         FRC Team 3560{" "}
         <span className="hover:text-blue-400 transition-colors duration-300">
@@ -206,7 +206,7 @@ function MainText() {
         Ready to build the future? Join our robotics club and dive into hands-on
         fun with robots! Registrations are now open for grade 9 - 12's. Work on
         cool projects, learn new skills, and compete in exciting challenges.
-        Don’t wait—sign up today and start your robotics adventure!
+        Don’t wait sign up today and start your robotics adventure!
       </p>
       <div className="flex gap-4">
         <WolfButton title="Let's Chat" href="/donors" />
@@ -260,7 +260,7 @@ function Countdown() {
     highlighted?: boolean;
   }) => (
     <div
-      className={`bg-gray-500/50 opacity-75 rounded p-4 flex min-w-0 flex-col items-center justify-center px-2 py-2 text-center transition-transform duration-300 sm:px-3 sm:py-3 ${
+      className={`bg-[url(/public/frcbg.jpg)] opacity-75 rounded p-4 flex min-w-0 flex-col items-center justify-center px-2 py-2 text-center transition-transform duration-300 sm:px-3 sm:py-3 ${
         highlighted ? "text-wolf-blue" : "text-white"
       }`}
     >
@@ -281,7 +281,7 @@ function Countdown() {
 
   return (
     <div className="flex justify-center px-4 sm:px-0">
-      <div className="w-full max-w-5xl rounded-3xl border border-white/10 bg-black/20 px-4 py-5 shadow-lg backdrop-blur-sm sm:px-6 sm:py-6">
+      <div className="w-full max-w-5xl rounded-3xl border border-white/10 bg-[url(/public/frcbg.jpg)] px-4 py-5 shadow-lg backdrop-blur-sm sm:px-6 sm:py-6">
         <div className="flex flex-col gap-3 sm:gap-4">
           <h3 className="text-center text-xl font-[Passion_One] text-white/90">
             {countdownText}
@@ -644,7 +644,7 @@ export default function Home() {
                     <h1 className="text-left text-xl font-semibold">
                       {qa.question}
                     </h1>
-                    <div className="h-1 grow ml-2 bg-gray-800/45"></div>
+                    <div className="h-1 grow ml-2 bg-[url('/public/frcbg.jpg)]"></div>
                   </button>
                   <AnimatePresence initial={false}>
                     {qa.expanded && (
